@@ -32,7 +32,7 @@ I'm an iOS developer in Delhi. I won Apple's Swift Student Challenge in 2026 and
 ## 🌐 Socials
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kartik-kaushikk)
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/28740380/kartik-kaushik) [Portfolio](https://kartikkaushikk.github.io/site/?campaign=github)
+[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/28740380/kartik-kaushik) [Portfolio](kartikkaushik.dev?campaign=github)
  <a href="https://www.producthunt.com/products/chalk-sum-math-puzzle?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-chalk-sum-math-puzzle" target="_blank" rel="noopener noreferrer"><img alt="Chalk &amp; Sum: Math Puzzle - Relaxing math puzzles on a chalkboard full of doodles | Product Hunt" width="150" height="24" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1296188&amp;theme=dark&amp;t=1793208993530"></a>
 ---
  
