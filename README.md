@@ -11,7 +11,7 @@ I'm an iOS developer in Delhi. I won Apple's Swift Student Challenge in 2026 and
 
 **Work**
 - iOS intern at Infosys, where I was on the team behind [Navi Mudra](https://github.com/kartikkaushikk/Navi-Mudra)
-
+- Portfolio: [kartikkaushik.dev](https://kartikkaushik.dev)
 ---
  
 ## 🛠 Tech Stack
